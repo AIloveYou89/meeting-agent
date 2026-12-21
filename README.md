@@ -8,7 +8,8 @@
 <p align="center">
   <a href="docs/01-tao-google-cloud.md">📖 Hướng dẫn cài đặt (có ảnh từng bước)</a> ·
   <a href="docs/03-su-dung.md">▶️ Cách dùng</a> ·
-  <a href="#-bảo-mật--riêng-tư">🔒 Bảo mật</a>
+  <a href="#-bảo-mật--riêng-tư">🔒 Bảo mật</a> ·
+  <a href="README.en.md">🇬🇧 English</a>
 </p>
 
 ---
